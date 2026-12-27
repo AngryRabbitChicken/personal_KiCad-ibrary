@@ -1,0 +1,6 @@
+*.bak
+*-bak
+*.tmp
+*.cache
+fp-info-cache
+~*.lck
